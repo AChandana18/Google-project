@@ -1,0 +1,7 @@
+myenv/
+*.pyd
+*.dll
+*.lib
+*.exe
+*.pt
+*.h5
